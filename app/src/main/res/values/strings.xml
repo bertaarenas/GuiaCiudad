@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GuiaCiudad</string>
+    <string name="titulo_guia">Guía de Barcelona</string>
+    <string name="tab_monumentos">Monumentos</string>
+    <string name="tab_restaurantes">Restaurantes</string>
+    <string name="tab_ocio">Ocio</string>
+</resources>
